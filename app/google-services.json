@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "409874193835",
+    "firebase_url": "https://blazezero-default-rtdb.firebaseio.com",
+    "project_id": "blazezero",
+    "storage_bucket": "blazezero.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409874193835:android:2bc9dd000ed4e3b6a646ee",
+        "android_client_info": {
+          "package_name": "com.example.blazezero"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "409874193835-j7ieckd0vg2absht913p1nl68drajmpf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.blazezero",
+            "certificate_hash": "bbd08d4a4dd9f8a64f31ddc3628bd8847ec9926b"
+          }
+        },
+        {
+          "client_id": "409874193835-7lhppil2dvtpdq7khrv2equh9tinm08l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnes50j4Qp2yIHEGacnbM81Cvaa_d6nPk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "409874193835-7lhppil2dvtpdq7khrv2equh9tinm08l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
